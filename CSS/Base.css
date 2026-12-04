@@ -1,11 +1,21 @@
-*{
+/* *{
     border:1px solid black;
+} */
+
+body{
+    background-image: url(../Images/HeroImage.jpg); 
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position-y: 50px;
 }
+
 header{
     display:flex;
     align-items: center;
-    margin:20px;
+    margin:0px;
     overflow-x: hidden;
+    background-color: #257f92;
+    padding: 10px
 }
 
 .hamburgerMenu{
