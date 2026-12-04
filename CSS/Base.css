@@ -42,19 +42,28 @@ nav{
     font-size: 1.5em;
 }
 
+section{
+    padding:10px
+ 
+}
+
+h2{
+    color:#237d90;
+    font-size: 2em;
+}
+
 /* pool content and content cards styling */
 /* ////////////////////////////////////// */
 .PoolContent{
     margin-top: 300px;
-    padding:10px
 }
 
-.PoolDesignHeader{
-    color:#237d90;
+ul{
+
+    list-style: none;
 }
 
 .PoolCards{
-    list-style: none;
     padding: 10px;
     /* display: flex;
     flex-direction: row;
@@ -92,18 +101,32 @@ nav{
     font-size: 2em;
 }
 
+
 /* ////////////////////////////////////// */
-/* about content and content cards styling */
-.about{
+/* Clients/Testimonials content and content cards styling */
+
+.Testomonials{
+    background-color: #237d90;
+}
+
+.TestomonialHeader{
+    color: aliceblue;
+}
+
+.Partners{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
     padding:10px
-
 }
 
-.AboutHeader{
-     color:#237d90;
+.Partners li{
+    margin: 10px;
+    width: 75px;
 }
 
-
-
-/* ////////////////////////////////////// */
-/* about content and content cards styling */
+.Testomonials img {
+    
+    width: 100%;
+}
