@@ -7,34 +7,44 @@
     <link rel="stylesheet" href="CSS/Reset.css">
     <link rel="stylesheet" href="CSS/Base.css">
     <link rel="stylesheet" href="CSS/about.css">
-    <script src="index.js"></script>
+    <script src="index.js" defer></script>
 
 </head>
 <body>
 
     <header>
-        <img class="navlogo" src="Images/dreampoolslogowhite.png" alt="Pool">
-        <div class="hamburgerMenu" id="hamburgerMenu" onclick="openNav()"><img alt="Navigation Menu"></div>
+        <img class="navlogo" src="Images/dreampoolslogowhite.png" class="navlogo" src="Images/dreampoolslogowhite.png" alt="Dream Pools">
+        <button class="hamburgerMenu" id="hamburgerMenu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="NAV">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
     </header>
 
-    <nav id="NAV" >
-        <p>This is the super coul nav</p>
+    <nav id="NAV" class="siteNav" aria-label="Main navigation" hidden>
+        <ul>
+            <li><a href="Index.html">Home</a></li>
+            <li><a href="Services.html">Services</a></li>
+            <li><a href="About.html">About</a></li>
+        </ul>
     </nav>
 
     <section class="AboutUs">
         <h2>ABOUT US</h2>
             <p>
-                Lorem ipsum dulor sit amet consectetur adipisicing elit. Ullam sit corrupti maxime recusandae optio obcaecati laborum aperiam at rerum quidem illum consectetur, quos iure hic aspernatur pariatur quod numquam totam.
+                At Drean Pool Designs, we are committed to offering the highest level of customer care and construction services because we know how much of an impact a beautiful, well-designed pool can have on your outdoor space. Our entire staff takes pride in making customized outdoor living areas and swimming pools. If you are ready to create the pool you’ve always dreamed of, let our pool builders provide the services you need.
             </p>
             <img alt="Fancy House With Pool" src="Images/opdf.jpg">
             <p>
-                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sapiente praesentium accusantium eveniet culpa, ducimus aperiam dicta vel possimus hic officiis perferendis nam illum iste quisquam magni necessitatibus aliquid a ea.
-            </p>
+                We have been designing and constructing custom pools for over two decades. Our dedication to high quality workmanship and exceptional customer service has allowed us to be recognized as a Top Rated Pool Builder in the USA. We know how to make beautiful, custom pools for affordable prices, and our construction team will never compromise in any area, always using the finest materials for your pool project. Our goal is to give you the most bang for your buck! Let us get you started by creating a full color, 3D conceptual design of your dream pool. From there, you can customize and adjust your final design before we begin construction..            </p>
             <img alt="Tropical Classic Pool" src="Images/opdb.jpg">
             <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum veniam voluptates porro quas eos eius suscipit aspernatur! Consectetur quis modi, magnam eum vel perferendis adipisci recusandae odio voluptate, libero nisi?
+                At Dream Pool Designs, we offer a wide variety of pool layouts and options for you to select from. We make sure you receive the personal attention you deserve, which is why our designer will work closely with you to make sure we create your perfect pool design. Our team is always able to work on your own custom designs as well. When we begin your new pool project, you can expect to see the following stages of construction:
             </p>
             <img alt="FreeForm" src="Images/HeroImage.jpg">
+            <p>
+                We can add all of the exterior pool design elements you need as well, including rock waterfalls, tiki huts, and outdoor kitchens. So why wait any longer? Let us get started on designing your dream pool right away!
+            </p>
     </section>
 
     <button>Services</button>
@@ -74,7 +84,8 @@
         </ul>
         <h2 class="TestomonialHeader">Testomonials</h2>
         <img alt="fivestarts" src="Images/fivestars.png">
-        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora, eveniet! Sunt enim necessitatibus, nam iure sapiente illum dicta. Repellat minus ullam alias magni cumque consequatur assumenda nisi placeat sit magnam!</p>
+        <p> My experience with Dream Pools was fantastic… Our experience throughout the build process was very good. Logistically everything was right on schedule. It seemed like there was almost no days where no work was being done on the pool in some way, shape, or fashion.
+</p>
     </section>
     <footer>
         <div class="Logo"><img class="navlogo" src="Images/dreampoolslogowhite.png" alt="Pool"></div>

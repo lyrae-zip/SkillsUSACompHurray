@@ -7,25 +7,32 @@
     <link rel="stylesheet" href="CSS/Reset.css">
     <link rel="stylesheet" href="CSS/Base.css">
     <link rel="stylesheet" href="CSS/Services.css">
-    <script src="index.js"></script>
+    <script src="index.js" defer></script>
 
 </head>
 <body>
 
     <header>
         <img class="navlogo" src="Images/dreampoolslogowhite.png" alt="Pool">
-        <div class="hamburgerMenu" id="hamburgerMenu" onclick="openNav()"><img alt="Navigation Menu"></div>
+        <button class="hamburgerMenu" id="hamburgerMenu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="NAV">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
     </header>
 
-    <nav id="NAV" >
-        <p>This is the super coul nav</p>
+    <nav id="NAV" class="siteNav" aria-label="Main navigation" hidden>
+        <ul>
+            <li><a href="Index.html">Home</a></li>
+            <li><a href="Services.html">Services</a></li>
+            <li><a href="About.html">About</a></li>
+        </ul>
     </nav>
 
     <section class="PoolContent">
         <h2>SERVICES</h2>
             <p>
-                Lorem ipsum dulor sit amet consectetur adipisicing elit. Ullam sit corrupti maxime recusandae optio obcaecati laborum aperiam at rerum quidem illum consectetur, quos iure hic aspernatur pariatur quod numquam totam.
-            </p>
+                Choose from any of more than 100 pre-selected designs. These are proven pool designs which have factored in efficiency in water circulation, maintenance, uniform water temperature and customer satisfaction.            </p>
         <ul class="PoolCards">
             <li class="PoolCard" id="Classic">
                 <h2 class="poolCardHeader">POOL CARD</h2>
@@ -50,8 +57,7 @@
     <section class="Designs">
         <h2>Classic Designs</h2>
         <p>
-            Lorem ipsum dulor sit amet consectetur adipisicing elit. Ullam sit corrupti maxime recusandae optio obcaecati laborum aperiam at rerum quidem illum consectetur, quos iure hic aspernatur pariatur quod numquam totam.
-        </p>
+            At Dream Pool Designs, we offer a wide variety of pool layouts and options for you to select from. We make sure you receive the personal attention you deserve, which is why our designer will work closely with you to make sure we create your perfect pool design. Our team is always able to work on your own custom designs as well. When we begin your new pool project, you can expect to see the following stages of construction:        </p>
 
     </section>
 
@@ -69,7 +75,8 @@
         
         <h2 class="TestomonialHeader">Testomonials</h2>
         <img alt="fivestarts" src="Images/fivestars.png">
-        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora, eveniet! Sunt enim necessitatibus, nam iure sapiente illum dicta. Repellat minus ullam alias magni cumque consequatur assumenda nisi placeat sit magnam!</p>
+        <p> My experience with Dream Pools was fantastic… Our experience throughout the build process was very good. Logistically everything was right on schedule. It seemed like there was almost no days where no work was being done on the pool in some way, shape, or fashion. </p>
+
     </section>
         <img class="WaveWhite" alt="wave" src="Images/waveborderbottom.svg">
 
@@ -77,7 +84,12 @@
 
         <h2>Financing</h2>
 
-        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nulla nam vel quia nihil commodi assumenda minus suscipit, iste minima praesentium fugiat, architecto sequi voluptatum nobis quos facilis dolores repellat odit.</p>
+        <p>With our nationwide resources, Oasis Pool Designs is completely suited to provide the most flexible financing options available today. We can develop a sound plan for your budget, and in most cases with approved credit, you can get 100% financing within 24 hours.
+
+<br>Oasis Pool Designs, Inc. has several equity financing programs, from one low monthly payment that not only will it cover your new pool & spa, but can help you consolidate bills and provide you with the extra cash. In fact, in some cases you may be able to re-finance with pool payments included for a total mortgage lower than what you pay currently or a credit line to take advantage of its low and flexible monthly payments.
+ 
+<br>Please visit the HFS Financial website and fill out the pre-qualification form to begin the process. </p>
+
     </section>
 
 <img class="WaveBlue" alt="wave" src="Images/waveborderblue.svg">

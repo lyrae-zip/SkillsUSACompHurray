@@ -6,25 +6,32 @@
     <title>Dream Pools</title>
     <link rel="stylesheet" href="CSS/Reset.css">
     <link rel="stylesheet" href="CSS/Base.css">
-    <script src="index.js"></script>
+    <script src="index.js" defer></script>
 
 </head>
 <body>
 
     <header>
         <img class="navlogo" src="Images/dreampoolslogowhite.png" alt="Pool">
-        <div class="hamburgerMenu" id="hamburgerMenu" onclick="openNav()"><img alt="Navigation Menu"></div>
+        <button class="hamburgerMenu" id="hamburgerMenu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="NAV">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
     </header>
 
-    <nav id="NAV" >
-        <p>This is the super coul nav</p>
+    <nav id="NAV" class="siteNav" aria-label="Main navigation" hidden>
+        <ul>
+            <li><a href="Index.html">Home</a></li>
+            <li><a href="Services.html">Services</a></li>
+            <li><a href="About.html">About</a></li>
+        </ul>
     </nav>
 
     <section class="PoolContent">
         <h2>Design your <br> dream pool</h2>
             <p>
-                Lorem ipsum dulor sit amet consectetur adipisicing elit. Ullam sit corrupti maxime recusandae optio obcaecati laborum aperiam at rerum quidem illum consectetur, quos iure hic aspernatur pariatur quod numquam totam.
-            </p>
+Choose from any of more than 100 pre-selected designs. These are proven pool designs which have factored in efficiency in water circulation, maintenance, uniform water temperature and customer satisfaction.            </p>
         <ul class="PoolCards">
             <li class="PoolCard" id="Classic">
                 <h2 class="poolCardHeader">POOL CARD</h2>
@@ -49,8 +56,7 @@
     <section class="about">
         <h2>Have A Dream Design Youve Always Wanted</h2>
         <p>
-            Lorem ipsum dulor sit amet consectetur adipisicing elit. Ullam sit corrupti maxime recusandae optio obcaecati laborum aperiam at rerum quidem illum consectetur, quos iure hic aspernatur pariatur quod numquam totam.
-        </p>
+Our goal is to offer the best prices and most friendly customer services in all of the USA. Whether we are constructing a brand new pool or concrete deck, we want to make sure you get the most bang for your buck. We are a reliable, quality oriented pool construction company that is here to serve you.        </p>
         <button class="button">About <a><img alt="Arrow"></a></button>
 
     </section>
@@ -68,7 +74,8 @@
         </ul>
         <h2 class="TestomonialHeader">Testomonials</h2>
         <img alt="fivestarts" src="Images/fivestars.png">
-        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora, eveniet! Sunt enim necessitatibus, nam iure sapiente illum dicta. Repellat minus ullam alias magni cumque consequatur assumenda nisi placeat sit magnam!</p>
+        <p> My experience with Dream Pools was fantastic… Our experience throughout the build process was very good. Logistically everything was right on schedule. It seemed like there was almost no days where no work was being done on the pool in some way, shape, or fashion.
+</p>
     </section>
 <img class="WaveWhite" alt="wave" src="Images/waveborderbottom.svg">
     <section class="History">
@@ -76,7 +83,7 @@
             <h1>20 Years</h1>
             <h2>of quality pools</h2>
         </div>
-        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nulla nam vel quia nihil commodi assumenda minus suscipit, iste minima praesentium fugiat, architecto sequi voluptatum nobis quos facilis dolores repellat odit.</p>
+        <p>We have been designing and constructing custom pools for over two decades. Our dedication to high quality workmanship and exceptional customer service has allowed us to be recognized as a Top Rated Pool Builder in the USA. Our goal is to give you the most bang for your buck! Let us get you started by creating a full color, 3D conceptual design of your dream pool. From there, you can customize and adjust your final design before we begin construction.</p>
         <button>Services</button>
     </section>
     <img class="WaveBlue" alt="wave" src="Images/waveborderblue.svg">

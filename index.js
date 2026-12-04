@@ -1,13 +1,10 @@
-function openNav() {
-    const NAV = document.getElementById("NAV");
+const navToggle = document.getElementById("hamburgerMenu");
+const nav = document.getElementById("NAV");
 
-    console.log("Opened Nav");
-    
-    if(NAV.style.display != "none"){
-        NAV.style.display = "none";
-    } else if(NAV.style.display == "none") {
-        NAV.style.display = "block";
-    }
-    
+if (navToggle && nav) {
+    navToggle.addEventListener("click", () => {
+        nav.hidden = !nav.hidden;
+        navToggle.setAttribute("aria-expanded", String(!nav.hidden));
+    });
 }
 
