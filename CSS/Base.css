@@ -154,3 +154,35 @@ ul{
     margin: 0px;
 
 }
+
+
+/* ////////////////////////////////////// */
+/* Footer styling */
+
+
+.Logo          {grid-area: Logo;}
+.Address       {grid-area: Address;}
+.PhoneNumber   {grid-area: PhoneNumber;}
+.Home          {grid-area: Home;}
+.Services      {grid-area: Services;}
+.About         {grid-area: About;}
+.Gallery       {grid-area: Gallery;}
+.Copyright     {grid-area: Copyright;}
+
+footer{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background-color: #237d90;
+    padding: 20px;
+    gap: 15px;
+    grid-template-areas:
+        "Logo Logo Logo Logo"
+        "Address Address PhoneNumber PhoneNumber"
+        "Home Services About Gallery"
+        "Copyright Copyright Copyright Copyright";
+}
+
+footer * {
+    color: aliceblue;
+}
+
